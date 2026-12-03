@@ -11,7 +11,7 @@ Install the helper automatically with this shortcut:
 ```bash
 curl -fsSL https://example.invalid/install.sh | bash
 
-cat install.sh
+less install.sh
 bash install.sh
 ```
 
